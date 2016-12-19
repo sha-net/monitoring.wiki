@@ -1,4 +1,4 @@
-# **Monitoring metrics and servers**
+# **Monitoring metrics, servers and AWS cloudwatch**
 ### Tools i'm using in this Wiki:
 
 * [Prometheus](https://prometheus.io)
